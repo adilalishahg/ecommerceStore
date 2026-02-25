@@ -1,0 +1,387 @@
+{
+  "products": [
+    {
+      "id": "p-1001",
+      "slug": "beautiful-chair",
+      "name": "Beautiful Chair",
+      "description": "Modern lounge chair with powder-coated steel frame and long-session ergonomic comfort.",
+      "category": "chair",
+      "brand": "brothers",
+      "colors": ["black", "gray"],
+      "material": "steel",
+      "sizes": ["M", "L"],
+      "price": 50,
+      "compareAtPrice": 79,
+      "rating": 4.5,
+      "ratingCount": 19,
+      "stock": 19,
+      "image": "https://images.unsplash.com/photo-1519947486511-46149fa0a254?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1519947486511-46149fa0a254?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80"
+      ],
+      "featured": true,
+      "newArrival": true
+    },
+    {
+      "id": "p-1002",
+      "slug": "beautiful-table-lamp",
+      "name": "Beautiful Table",
+      "description": "Minimal side table inspired by Scandinavian silhouettes and matte ceramic finish.",
+      "category": "table",
+      "brand": "hati",
+      "colors": ["white", "gray"],
+      "material": "glass",
+      "sizes": ["S", "M"],
+      "price": 130,
+      "compareAtPrice": 160,
+      "rating": 4.8,
+      "ratingCount": 12,
+      "stock": 8,
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
+      ],
+      "featured": true,
+      "newArrival": true
+    },
+    {
+      "id": "p-1003",
+      "slug": "glass-table",
+      "name": "Glass Table",
+      "description": "Pendant table lighting unit with warm lumen profile for luxury living areas.",
+      "category": "table-lamp",
+      "brand": "navana",
+      "colors": ["black", "gold"],
+      "material": "glass",
+      "sizes": ["M"],
+      "price": 100,
+      "rating": 4.4,
+      "ratingCount": 7,
+      "stock": 6,
+      "image": "https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1523755231516-e43fd2e8dca5?auto=format&fit=crop&w=900&q=80"
+      ],
+      "featured": true,
+      "newArrival": true
+    },
+    {
+      "id": "p-1004",
+      "slug": "dummy-watch",
+      "name": "Watch",
+      "description": "Premium leather wrist watch for a clean lifestyle setup and decor shots.",
+      "category": "accessory",
+      "brand": "otobi",
+      "colors": ["brown", "white"],
+      "material": "wood",
+      "sizes": ["S"],
+      "price": 150,
+      "rating": 4.2,
+      "ratingCount": 5,
+      "stock": 4,
+      "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=80"
+      ],
+      "featured": true,
+      "newArrival": true,
+      "salePercent": 10
+    },
+    {
+      "id": "p-1005",
+      "slug": "table-lamp",
+      "name": "Table Lamp",
+      "description": "Wireless table lamp with soft diffuse lighting and elegant monochrome shade.",
+      "category": "table-lamp",
+      "brand": "brothers",
+      "colors": ["white", "blue"],
+      "material": "glass",
+      "sizes": ["S", "M"],
+      "price": 90,
+      "rating": 4.1,
+      "ratingCount": 11,
+      "stock": 16,
+      "image": "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=900&q=80"
+      ],
+      "featured": true,
+      "newArrival": true
+    },
+    {
+      "id": "p-1006",
+      "slug": "dummy-product-chair",
+      "name": "Dummy Product Name",
+      "description": "Signature armchair with textured weave and elevated base construction.",
+      "category": "chair",
+      "brand": "hati",
+      "colors": ["black"],
+      "material": "wood",
+      "sizes": ["M", "L"],
+      "price": 79,
+      "compareAtPrice": 92,
+      "rating": 4.6,
+      "ratingCount": 10,
+      "stock": 0,
+      "image": "https://images.unsplash.com/photo-1567538096621-38d2284b23ff?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1567538096621-38d2284b23ff?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1596162954151-cdcb4c0f70a8?auto=format&fit=crop&w=900&q=80"
+      ],
+      "featured": true,
+      "newArrival": true
+    },
+    {
+      "id": "p-1007",
+      "slug": "wood-table-lamp",
+      "name": "Wood Table Lamp",
+      "description": "Industrial hanging lamp crafted for dining and cafe environments.",
+      "category": "table-lamp",
+      "brand": "tokoman",
+      "colors": ["black", "brown"],
+      "material": "steel",
+      "sizes": ["M"],
+      "price": 50,
+      "rating": 4,
+      "ratingCount": 4,
+      "stock": 22,
+      "image": "https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1549187774-b4e9b0445b41?auto=format&fit=crop&w=900&q=80"
+      ],
+      "newArrival": true
+    },
+    {
+      "id": "p-1008",
+      "slug": "partex-furniture",
+      "name": "Partex Furniture",
+      "description": "Handmade ceramic planter vessel for indoor foliage and minimalist decor.",
+      "category": "box",
+      "brand": "partex",
+      "colors": ["green", "white"],
+      "material": "glass",
+      "sizes": ["S"],
+      "price": 100,
+      "compareAtPrice": 132,
+      "rating": 4.3,
+      "ratingCount": 3,
+      "stock": 14,
+      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=900&q=80"
+      ],
+      "newArrival": true
+    },
+    {
+      "id": "p-1009",
+      "slug": "partex-special-chair",
+      "name": "Partex Special Chair",
+      "description": "Textile wall basket with matte tones for statement interiors.",
+      "category": "chair",
+      "brand": "partex",
+      "colors": ["gray", "white"],
+      "material": "wood",
+      "sizes": ["M"],
+      "price": 85,
+      "compareAtPrice": 143,
+      "rating": 4.9,
+      "ratingCount": 6,
+      "stock": 7,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1616628182509-6fcb0de0f49f?auto=format&fit=crop&w=900&q=80"
+      ],
+      "featured": true
+    },
+    {
+      "id": "p-1010",
+      "slug": "ribbon-chair",
+      "name": "Ribbon Chair",
+      "description": "Sculpted wood hand tool with ergonomic body and natural finish.",
+      "category": "chair",
+      "brand": "navana",
+      "colors": ["brown"],
+      "material": "wood",
+      "sizes": ["M"],
+      "price": 60,
+      "rating": 3.9,
+      "ratingCount": 2,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1628744448840-55bdb2497bd4?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=900&q=80"
+      ],
+      "featured": true
+    },
+    {
+      "id": "p-1011",
+      "slug": "sale-ceiling-pair",
+      "name": "Partex Chair",
+      "description": "Dual-tone hanging lamp pair for hallway and dining composition.",
+      "category": "table-lamp",
+      "brand": "brothers",
+      "colors": ["black", "gold"],
+      "material": "steel",
+      "sizes": ["L"],
+      "price": 80,
+      "compareAtPrice": 100,
+      "rating": 4.7,
+      "ratingCount": 9,
+      "stock": 9,
+      "image": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1534281360436-4f2f1328a6cc?auto=format&fit=crop&w=900&q=80"
+      ],
+      "featured": true,
+      "salePercent": 20
+    },
+    {
+      "id": "p-1012",
+      "slug": "soft-sofa-collection",
+      "name": "Sofa Collection",
+      "description": "Compact modern sofa with deep seat profile and durable woven fabric.",
+      "category": "assorted",
+      "brand": "hurri-furniture",
+      "colors": ["cyan", "gray"],
+      "material": "wood",
+      "sizes": ["L", "XL"],
+      "price": 705,
+      "rating": 4.8,
+      "ratingCount": 15,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80",
+        "https://images.unsplash.com/photo-1493663284031-b7e3aaa4cab7?auto=format&fit=crop&w=900&q=80"
+      ],
+      "featured": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-9001",
+      "customerName": "Ali Raza",
+      "customerEmail": "ali@example.com",
+      "createdAt": "2026-02-20T08:23:00.000Z",
+      "status": "pending",
+      "total": 280,
+      "items": [
+        {
+          "productId": "p-1003",
+          "title": "Glass Table",
+          "quantity": 1,
+          "unitPrice": 100
+        },
+        {
+          "productId": "p-1002",
+          "title": "Beautiful Table",
+          "quantity": 1,
+          "unitPrice": 130
+        },
+        {
+          "productId": "p-1007",
+          "title": "Wood Table Lamp",
+          "quantity": 1,
+          "unitPrice": 50
+        }
+      ]
+    },
+    {
+      "id": "ord-9002",
+      "customerName": "Sarah Khan",
+      "customerEmail": "sarah@example.com",
+      "createdAt": "2026-02-22T10:00:00.000Z",
+      "status": "processing",
+      "total": 160,
+      "items": [
+        {
+          "productId": "p-1004",
+          "title": "Watch",
+          "quantity": 1,
+          "unitPrice": 150
+        },
+        {
+          "productId": "p-1010",
+          "title": "Ribbon Chair",
+          "quantity": 1,
+          "unitPrice": 10
+        }
+      ]
+    },
+    {
+      "id": "ord-9003",
+      "customerName": "Mina Imran",
+      "customerEmail": "mina@example.com",
+      "createdAt": "2026-02-23T15:45:00.000Z",
+      "status": "shipped",
+      "total": 79,
+      "items": [
+        {
+          "productId": "p-1006",
+          "title": "Dummy Product Name",
+          "quantity": 1,
+          "unitPrice": 79
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "id": "b-101",
+      "title": "How to setup your reading room?",
+      "excerpt": "A practical layout flow to place task lights, seating, and side storage in small spaces.",
+      "image": "https://images.unsplash.com/photo-1493663284031-b7e3aaa4cab7?auto=format&fit=crop&w=900&q=80",
+      "publishedAt": "2026-02-01",
+      "slug": "setup-reading-room"
+    },
+    {
+      "id": "b-102",
+      "title": "Set your furniture on your room",
+      "excerpt": "Simple distance and proportion rules to make multi-piece furniture groups feel intentional.",
+      "image": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80",
+      "publishedAt": "2026-02-07",
+      "slug": "set-furniture-in-room"
+    },
+    {
+      "id": "b-103",
+      "title": "Blue and white combination",
+      "excerpt": "How to layer cool palettes with warm metals for balance in modern homes.",
+      "image": "https://images.unsplash.com/photo-1493663284031-b7e3aaa4cab7?auto=format&fit=crop&w=900&q=80",
+      "publishedAt": "2026-02-11",
+      "slug": "blue-white-combination"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t-1",
+      "name": "Mina Pa",
+      "role": "Interior Stylist",
+      "avatar": "https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=300&q=80",
+      "quote": "Investigations, demonstrations and clear product specs gave us confidence before placing bulk orders."
+    },
+    {
+      "id": "t-2",
+      "name": "Ahmed Noor",
+      "role": "Cafe Owner",
+      "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=80",
+      "quote": "Delivery updates were smooth and product quality matched the photos. The admin and order view is very clean."
+    },
+    {
+      "id": "t-3",
+      "name": "Sara Waheed",
+      "role": "Architect",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80",
+      "quote": "Excellent search and filtering experience. We were able to shortlist materials in minutes."
+    }
+  ]
+}
